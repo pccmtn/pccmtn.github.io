@@ -6,6 +6,7 @@ permalink: /media/
 # Media
 
 ## Media Coverage
+- **Berliner Netzwerk Arbeitsmarktforschung**: ["Recap: BeNA Skills Camp on Classification, Performance and Benchmarking with LLMs"](https://labor-research.net/2026/12/10/recap-bena-skills-camp-on-classification-performance-and-benchmarking-with-llms/)
 - **Algemeen Dagblad**: [“Commercials put men more often in a box than women”](https://www.ad.nl/podcasts/aflevering/reclames-duwen-man-nog-vaker-in-een-hokje-dan-vrouw-38363712)
 - **Erasmus School of Economics**: [“Men are most stereotypically depicted in TV advertisements compared to women”](https://www.eur.nl/en/ese/news/men-are-most-stereotypically-depicted-tv-advertisements-compared-women)
 - **Embassy of Italy in Singapore**: [“Italian Research Day In The World 2024: Interviews With Young Italian Researchers In Singapore”](https://ambsingapore.esteri.it/en/news/dall_ambasciata/2024/05/italian-research-day-in-the-world-2024-interviews-with-young-italian-researchers-in-singapore/)<br>
